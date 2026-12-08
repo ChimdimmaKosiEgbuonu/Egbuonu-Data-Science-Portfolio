@@ -22,4 +22,5 @@ https://github.com/ChimdimmaKosiEgbuonu/Egbuonu-Data-Science-Portfolio/tree/main
 
 Machine Learning Project:
 My most recent and third project was a Streamlit application on machine learning, which will be linked below. In this project, the user can use a sample dataset or upload their own, and experiment with different factors and settings to view how it impacts machine learning.
+https://github.com/ChimdimmaKosiEgbuonu/Egbuonu-Data-Science-Portfolio/tree/main/MLStreamlitApp
 
