@@ -1,7 +1,7 @@
 # Egbuonu-Data-Science-Portfolio
 
 # Purpose and Plan:
-The main purpose of this portfolio's repository is to serve as a place to document and hold future projects from my Introduction to Data Science class. For this portfolio, I plan on organizing future projects based specifically on their key elements, such as a folder for data visualization, machine learning, and data wrangling. 
+The main purpose of this portfolio's repository is to serve as a place to document and hold projects from my Introduction to Data Science class. For this portfolio, I organized projects based specifically on their key elements, such as a specific folders for data visualization, machine learning, and data wrangling. 
 
 
 # Skills:
