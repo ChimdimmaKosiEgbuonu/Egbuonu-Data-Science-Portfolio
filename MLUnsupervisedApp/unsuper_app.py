@@ -148,7 +148,7 @@ st.write("Information: Dendrograms are diagrams that look very similar to trees 
 agg = AgglomerativeClustering(n_clusters = h_k, linkage = "ward")
 cluster_labels = agg.fit_predict(X_scaled)
 
-fig_agg, ax_agg = plt.subplots=(10, 7)
+fig_agg, ax_agg = plt.subplots(figsize = (10, 7))
 scatter = ax_agg.scatter(X_pca[:, 0], X_pca[:, 1], c=cluster_labels, cmap='inferno', s=60, edgecolor='k', alpha=0.7)
 ax_agg.set_xlabel('Principal Component 1')
 ax_agg.set_ylabel('Principal Component 2')
@@ -176,4 +176,4 @@ ax_pca.set_ylabel(f"Principal Component 2 ({explained_variance[1]:.1f}% variance
 ax_pca.set_title(f"2D PCA Projection ({n_comp} Components Total: {sum(explained_variance):.1f}% Variance)")
 ax_pca.grid(True)
 st.pyplot(fig_pca)
-st.write("Information: This visualization shows the projection of the pca, or Principal Component Analysis, by looking at the two principle components ")
+st.write("Information: This visualization shows the projection of the pca, or Principal Component Analysis, by looking at the two principle components")
