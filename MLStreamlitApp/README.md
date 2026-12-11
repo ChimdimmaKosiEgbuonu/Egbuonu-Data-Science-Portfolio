@@ -1,6 +1,6 @@
 **Overview of App:**
 
-This project is a machine learning (ML) Streamlit interactive app. On this application, users can upload their own dataset file (in CSV form) or use the sample dataset that has already been uploaded into the app (the famous Iris dataset!). Once you do this, you can train and test the data, set your test set size, model hyperparameters, the number of minimum sample splits and your criterion, and it will return with a confusion matrix model and a decision tree model, all of which will teach you how ML works!
+This project is a machine learning (ML) Streamlit interactive app. On this application, users can upload their own dataset file (in CSV form) or use the well-known Iris dataset that has already been uploaded into the app. Upon completing this, you can train and test the data, set your test set size, model hyperparameters, the number of minimum sample splits and your criterion, and it will return with a confusion matrix model and a decision tree model, all of which will teach you how ML works!
 
 **Link to Deployed App:**
 
@@ -26,7 +26,9 @@ scikit-learn
 **Models Used and Hyperparameters Adjustment:**
 
 Models: Decision Tree
+
 Hyperparameters for Decision Tree: Max Depth, Min Samples Split, and Criterion
+
 Performance Metrics: Accuracy, Precision, Recall
 
 **References:**
