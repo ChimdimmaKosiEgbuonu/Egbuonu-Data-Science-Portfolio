@@ -113,7 +113,7 @@ st.write ("Information: What the silhouette score does is score from a range of 
 fig_km, ax_km = plt.subplots(figsize=(8, 6))
 for cluster_label in np.unique(clusters):
     indices = np.where(clusters == cluster_label)
-    ax_xm.scatter(X_pca[indices, 0], X_pca[indices, 1],
+    ax_km.scatter(X_pca[indices, 0], X_pca[indices, 1],
                 alpha=0.7, edgecolor='k', s=60, label=f'Cluster {cluster_label}')
 ax_km.set_xlabel('Principal Component 1')
 ax_km.set_ylabel('Principal Component 2')
