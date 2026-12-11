@@ -1,16 +1,16 @@
-## README for Machine Learning App:
+# README for Machine Learning App:
 
-# Project Overview:
+Project Overview:
 
-# Link To Deployed App
+Link To Deployed App
 
-# How to Run App Locally
+How to Run App Locally
 
-# Libraries Needed
+Libraries Needed
 
-# Models Used and Hyperparameter Adjustment
+Models Used and Hyperparameter Adjustment
 
-# References Used 
+References Used 
 
-# Screenshot of App
+Screenshot of App
 
