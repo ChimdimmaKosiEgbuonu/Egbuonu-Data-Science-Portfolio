@@ -148,16 +148,15 @@ st.write("Information: Dendrograms are diagrams that look very similar to trees 
 agg = AgglomerativeClustering(n_clusters = h_k, linkage = "ward")
 cluster_labels = agg.fit_predict(X_scaled)
 
-fig_agg, ax_agg = plt.subplots(figsize = (10, 7))
-scatter = ax_agg.scatter(X_pca[:, 0], X_pca[:, 1], c=cluster_labels, cmap='inferno', s=60, edgecolor='k', alpha=0.7)
-ax_agg.set_xlabel('Principal Component 1')
-ax_agg.set_ylabel('Principal Component 2')
-ax_agg.set_title('Agglomerative Clustering on Dataset of Selection (via PCA)')
+fig_agg, ax_agg = plt.subplots(figsize=(10, 7))
+scatter = ax_agg.scatter(X_pca[:, 0], X_pca[:, 1], c=cluster_labels, cmap="inferno", s=60, edgecolor="k", alpha=0.7)
+ax_agg.set_xlabel("Principal Component 1")
+ax_agg.set_ylabel("Principal Component 2")
+ax_agg.set_title("Agglomerative Clustering on Dataset of Selection (via PCA)")
 ax_agg.legend(*scatter.legend_elements(), title="Clusters")
 ax_agg.grid(True)
 st.pyplot(fig_agg)
-st.write("Information: These visualization display agglomerative clustering in action, as display by the data points via the principal components")
-
+st.write("Information: These visualizations display agglomerative clustering in action, as displayed by the data points via the principal components.")
 
 #Part 6: PCA
 st.header("3.(PCA)")
