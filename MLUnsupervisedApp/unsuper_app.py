@@ -149,7 +149,7 @@ agg = AgglomerativeClustering(n_clusters = h_k, linkage = "ward")
 cluster_labels = agg.fit_predict(X_scaled)
 
 fig_agg, ax_agg = plt.subplots=(10, 7)
-scatter = plt.scatter(X_pca[:, 0], X_pca[:, 1], c=cluster_labels, cmap='inferno', s=60, edgecolor='k', alpha=0.7)
+scatter = ax_agg.scatter(X_pca[:, 0], X_pca[:, 1], c=cluster_labels, cmap='inferno', s=60, edgecolor='k', alpha=0.7)
 ax_agg.set_xlabel('Principal Component 1')
 ax_agg.set_ylabel('Principal Component 2')
 ax_agg.set_title('Agglomerative Clustering on Dataset of Selection (via PCA)')
