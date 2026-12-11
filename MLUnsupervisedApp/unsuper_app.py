@@ -3,8 +3,8 @@
 
 #Part 1: Uploading Libraries
 import pandas as pd      
-import numpy as np        
-import matplotlib.pyplot as plt  
+import numpy as np  
+import matplotlib as plt
 import streamlit as st
 from sklearn.datasets import fetch_openml
 from sklearn.preprocessing import StandardScaler
