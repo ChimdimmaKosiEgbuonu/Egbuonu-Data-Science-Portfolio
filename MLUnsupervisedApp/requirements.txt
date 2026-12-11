@@ -3,6 +3,8 @@ Below is a list of the necessary libraries for this application:
 - pandas    
 - matplotlib.pyplot 
 - streamlit 
+- numpy
+- numpy
 - sklearn.datasets 
 - sklearn.preprocessing 
 - scipy.cluster.hierarchy 
