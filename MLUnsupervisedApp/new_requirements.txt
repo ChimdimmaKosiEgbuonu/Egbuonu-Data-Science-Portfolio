@@ -1,8 +1,6 @@
 Below is a list of the necessary libraries for this application:
 
 - pandas    
-- numpy    
-- seaborn        
 - matplotlib.pyplot 
 - streamlit 
 - sklearn.datasets 

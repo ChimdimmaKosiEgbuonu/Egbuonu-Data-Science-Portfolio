@@ -2,9 +2,7 @@
 # imports all of the needed libraries for this portfolio update
 
 #Part 1: Uploading Libraries
-import pandas as pd      
-import numpy as np     
-import seaborn as sns          
+import pandas as pd              
 import matplotlib.pyplot as plt  
 import streamlit as st
 from sklearn.datasets import fetch_openml
