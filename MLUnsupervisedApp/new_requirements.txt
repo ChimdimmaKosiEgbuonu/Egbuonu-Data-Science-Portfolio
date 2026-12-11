@@ -1,14 +1,14 @@
 Below is a list of the necessary libraries for this application:
 
-pandas    
-numpy    
-seaborn        
-matplotlib.pyplot 
-streamlit 
-sklearn.datasets 
-sklearn.preprocessing 
-scipy.cluster.hierarchy 
-sklearn.cluster 
-sklearn.decomposition 
-plotly.express 
-sklearn.metrics 
+- pandas    
+- numpy    
+- seaborn        
+- matplotlib.pyplot 
+- streamlit 
+- sklearn.datasets 
+- sklearn.preprocessing 
+- scipy.cluster.hierarchy 
+- sklearn.cluster 
+- sklearn.decomposition 
+- plotly.express 
+- sklearn.metrics 
