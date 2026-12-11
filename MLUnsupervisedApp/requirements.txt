@@ -1,13 +1,8 @@
-Below is a list of the necessary libraries for this application:
+pandas    
+matplotlib
+streamlit 
+numpy
+scikit-learn
+scipy 
 
-- pandas    
-- matplotlib.pyplot 
-- streamlit 
-- numpy
-- numpy
-- sklearn.datasets 
-- sklearn.preprocessing 
-- scipy.cluster.hierarchy 
-- sklearn.cluster 
-- sklearn.decomposition 
-- sklearn.metrics 
+
