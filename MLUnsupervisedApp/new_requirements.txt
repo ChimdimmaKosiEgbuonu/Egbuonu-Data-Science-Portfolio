@@ -10,5 +10,4 @@ Below is a list of the necessary libraries for this application:
 - scipy.cluster.hierarchy 
 - sklearn.cluster 
 - sklearn.decomposition 
-- plotly.express 
 - sklearn.metrics 
