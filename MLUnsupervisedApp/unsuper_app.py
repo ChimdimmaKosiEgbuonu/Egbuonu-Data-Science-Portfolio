@@ -160,7 +160,7 @@ st.write("Information: These visualizations display agglomerative clustering in 
 
 #Part 6: PCA
 st.header("(PCA)")
-st.sidebar.header("Settings for PCA Settings")
+st.sidebar.header("Settings for PCA")
 n_comp = st.sidebar.slider("PCA: Number of components", min_value=2, max_value=min(X_scaled.shape[1], 10), value=2)
 
 
