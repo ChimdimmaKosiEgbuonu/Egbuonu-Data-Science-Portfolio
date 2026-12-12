@@ -101,7 +101,7 @@ for k_val in ks:
 
 #visualization
 fig_sil, ax_sil = plt.subplots(figsize=(8, 6))
-ax_sil.plot(ks, silhouette_scores, marker="o", cmap="cividis")
+ax_sil.plot(ks, silhouette_scores, marker="o")
 ax_sil.set_xlabel("Number of Clusters (k)")
 ax_sil.set_ylabel("Silhouette Score")
 ax_sil.set_title("Silhouette Score Across k")
