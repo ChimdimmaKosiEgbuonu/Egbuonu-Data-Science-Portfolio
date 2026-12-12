@@ -14,7 +14,8 @@ This Streamlit app is a data analysis project on the "Palmer Penguins" dataset. 
 
 **Link to Deployed App:**
 
-Here is a link to the deployed app itself: https://egbuonu-data-science-portfolio ewezmmfmdaqe2ydrlv75ij.streamlit.app/
+Here is a link to the deployed app itself: 
+https://egbuonu-data-science-portfolio ewezmmfmdaqe2ydrlv75ij.streamlit.app/
 
 **How to Run App Locally:**
 
