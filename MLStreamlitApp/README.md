@@ -32,16 +32,14 @@ Hyperparameters for Decision Tree: Max Depth, Min Samples Split, and Criterion
 
 Performance Metrics: Accuracy, Precision, Recall
 
+
 **References:**
 
-Below, I have attached two references that I used for completing this project:
+Google for Developers, Classification: Accuracy, recall, precision, and related metrics (I used this for defining the concepts of accuracy, precision, and recall) https://developers.google.com/machine-learning/crash-course/classification/accuracy-precision-recall
 
-Streamlit, 
+UC Irvine Machine Learning Repository, Iris (I used this for additional information and inspiration for using the "Iris" dataset as my sample dataset for my app. https://archive.ics.uci.edu/dataset/53/iris
 
-UC Irvine Machine Learning Repository, Palmer Penguins (I used this for additional information and inspiration for using the "Palmer Penguins" dataset as my sample dataset for my app.
-https://archive.ics.uci.edu/dataset/690/palmer+penguins-3
-
-
+Serrano, Chapter 7 (for defining the concepts of accuracy, precision, and recall)
 
 
 **Screenshot of App:**
