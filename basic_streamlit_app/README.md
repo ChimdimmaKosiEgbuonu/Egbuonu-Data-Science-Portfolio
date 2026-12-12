@@ -19,7 +19,7 @@ Here is a link to the deployed app itself: https://egbuonu-data-science-portfoli
 
 Here are the instructions for how to run this app locally. Once you open your terminal, run this following command exactly:
 
-1) streamlit run basic_streamlit_app/main.py
+- streamlit run basic_streamlit_app/main.py
 
 **Libraries Needed:**
 
