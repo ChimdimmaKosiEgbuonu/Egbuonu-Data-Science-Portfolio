@@ -1,5 +1,5 @@
 
-**Overview of App:**
+**Overview of Project:**
 
 In this project, I applied my skills in tidy data and data cleaning through creating a notebook on the 'Mutant Moneyball" dataset from "the X-Men" and applied the principles of data cleaning and tidy data to derive findings and visualize the data in an organized manner that allows for deeper understanding of the dataset itself. For this project, the principles of tidy data were of great influence, with these principles being:
 
