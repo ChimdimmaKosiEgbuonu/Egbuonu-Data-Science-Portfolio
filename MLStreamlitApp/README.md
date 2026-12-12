@@ -24,6 +24,14 @@ matplotlib
 scikit-learn
 
 
+**Models Used and Hyperparameters Adjustment:**
+
+Models: Decision Tree
+
+Hyperparameters for Decision Tree: Max Depth, Min Samples Split, and Criterion
+
+Performance Metrics: Accuracy, Precision, Recall
+
 **References:**
 
 Below, I have attached two references that I used for completing this project:
