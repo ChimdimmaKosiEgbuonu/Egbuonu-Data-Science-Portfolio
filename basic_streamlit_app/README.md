@@ -25,10 +25,15 @@ Here are the instructions for how to run this app locally. Once you open your te
 
 The libraries you will need for this app are:
 pandas
+
 os 
+
 seaborn
+
 matplotlib
+
 streamlit
+
 
 **References:**
 
