@@ -12,6 +12,7 @@ st.write("Description of App: This is my very first Streamlit app. This app allo
 
 
 #calls the .csv dataset file that will be used for the app
+csv_path = Path(__file__).parent / "data" / penguins.csv
 df = pd.read_csv("data/penguins.csv")
 st.write("This is the data that this app will be analyzing:")
 
