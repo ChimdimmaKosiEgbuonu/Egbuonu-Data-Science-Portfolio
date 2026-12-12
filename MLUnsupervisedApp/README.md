@@ -1,6 +1,7 @@
 # README for Machine Learning App:
 
 **Project Overview:**
+This project is an unsupervised machine learning (ML) application. In this app, users can use the sample dataset provided on red wine quality or upload a dataset of their choosing to begin. Following the user's selection, they are able to gain hands-on experience with unsupervised machine learning, such as by experimenting with the adjustable hyperparameters to explore how the adjustments impact the models within the project. As unsupervised ML is a large facet of data science, users are able to deepen their knowledge of unsupervised ML through interacting with the application, its features, and models. Enjoy!
 
 **Link To Deployed App:**
 
@@ -31,7 +32,7 @@ The libraries you will need for this app are:
 
 Models: K-Means Clustering, Hierarchical Clustering, PCA
 
-Hyperparameters for Decision Tree: Number of clusters (k), number of components, and cluster size
+Hyperparameters for Models: Number of clusters (k), number of components, and cluster size
 
 Performance Metrics: Explained Variance Ratio and Silhouette Score 
 
