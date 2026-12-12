@@ -24,15 +24,12 @@ Here are the instructions for how to run this app locally. Once you open your te
 **Libraries Needed:**
 
 The libraries you will need for this app are:
-pandas
+- pandas
+- os 
+- seaborn
+- matplotlib
+- streamlit
 
-os 
-
-seaborn
-
-matplotlib
-
-streamlit
 
 
 
