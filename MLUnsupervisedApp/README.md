@@ -37,7 +37,11 @@ Performance Metrics: Explained Variance Ratio and Silhouette Score
 
 
 **References Used:**
+OpenML, "wine-quality-red", - This reference was used via being the source of where I derived the red wine quality dataset that serves as the sample dataset in the application.
+https://www.openml.org/search?type=data&sort=version&status=any&order=asc&exact_name=wine-quality-red&id=40691
 
+CodeAcademy, "What is Streamlit? A Complete Guide for Building Data Apps" - This references was used to assist in coding for the Streamlit application of the project itself.
+https://www.codecademy.com/article/what-is-streamlit-
 
 **Screenshot of App:**
 
