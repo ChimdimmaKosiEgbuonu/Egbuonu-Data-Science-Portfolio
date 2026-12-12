@@ -1,6 +1,7 @@
 #importing neccesary libraries
 
-import pandas as pd            
+import pandas as pd    
+import pathlib as Path        
 import seaborn as sns          
 import matplotlib.pyplot as plt  
 import streamlit as st        
@@ -12,7 +13,7 @@ st.write("Description of App: This is my very first Streamlit app. This app allo
 
 
 #calls the .csv dataset file that will be used for the app
-csv_path = Path(__file__).parent / "data" / penguins.csv
+csv_path = Path(__file__).parent / "data" / "penguins.csv"
 df = pd.read_csv("data/penguins.csv")
 st.write("This is the data that this app will be analyzing:")
 
