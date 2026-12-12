@@ -35,12 +35,15 @@ matplotlib
 streamlit
 
 
+
 **References:**
 
 Below, I have attached two references that I used for completing this project:
 
+
 Streamlit, "Create An App" - This reference was used for additional information for creating an app on the Streamlit platform and basic information on how to use and code for Streamlit.
 https://docs.streamlit.io/get-started/tutorials/create-an-app
+
 
 UC Irvine Machine Learning Repository, "Palmer Penguins" - This reference was used for additional information and inspiration for using the "Palmer Penguins" dataset as my sample dataset for my app.
 https://archive.ics.uci.edu/dataset/690/palmer+penguins-3
