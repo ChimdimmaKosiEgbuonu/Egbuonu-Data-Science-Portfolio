@@ -84,7 +84,7 @@ st.sidebar.header("K-Means Settings")
 k = st.sidebar.slider("K-Means: Number of clusters (k)", min_value=2, max_value=10, value=3)
 
 #kmeans
-kmeans = KMeans(num_clusters=k, random_state=42, n_init = 10)
+kmeans = KMeans(n_clusters=k, random_state=42, n_init = 10)
 clusters = kmeans.fit_predict(X_scaled)
 
 
@@ -94,7 +94,7 @@ silhouette_scores = []  # Silhouette scores for each k
 
 # Loop over the range of k values
 for k_val in ks:
-    km = KMeans(num_clusters=k_val, random_state=42, n_init = 10)
+    km = KMeans(n_clusters=k_val, random_state=42, n_init = 10)
     km.fit(X_scaled)
     labels = km.labels_
     silhouette_scores.append(silhouette_score(X_scaled, labels))
@@ -145,7 +145,7 @@ st.write("Information: Dendrograms are diagrams that look very similar to trees 
 
 #agglomerativeclustering
 
-agg = AgglomerativeClustering(num_clusters = h_k, linkage = "ward")
+agg = AgglomerativeClustering(n_clusters = h_k, linkage = "ward")
 cluster_labels = agg.fit_predict(X_scaled)
 
 fig_agg, ax_agg = plt.subplots(figsize=(10, 7))
