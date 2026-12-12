@@ -22,9 +22,12 @@ My second project was a tidy data project using the Mutant Moneyball dataset, ba
 https://github.com/ChimdimmaKosiEgbuonu/Egbuonu-Data-Science-Portfolio/tree/main/TidyData-Project
 
 Supervised Machine Learning Project:
-My most recent and third project was a Streamlit application on machine learning, which will be linked below. In this project, the user can use a sample dataset or upload their own, and experiment with different factors and settings to view how it impacts machine learning.
+My third project was a Streamlit application on supervised machine learning. In this project, the user can use a sample dataset or upload their own, and experiment with different factors and settings to view how it impacts machine learning.
 https://github.com/ChimdimmaKosiEgbuonu/Egbuonu-Data-Science-Portfolio/tree/main/MLStreamlitApp
 
 Final Project - Unsupervised Learning Project:
+My fourth and final project for this course was a Streamlit application on unsupervised machine learning. Similarly to my supervised machine learning project, the user can use a sample dataset or upload one of their own, and gain hands-on experience with how unsupervised machine learning works via experimenting with the interactive features on the app.
+https://github.com/ChimdimmaKosiEgbuonu/Egbuonu-Data-Science-Portfolio/tree/main/MLUnsupervisedApp
+
 
 
