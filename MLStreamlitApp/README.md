@@ -6,6 +6,7 @@ This project is a machine learning (ML) Streamlit interactive app. On this appli
 
 Here is a link to the deployed app itself: https://egbuonu-data-science-portfolio-flower.streamlit.app/
 
+
 **How to Run App Locally:**
 
 Here are the instructions for how to run this app locally. Please ensure to follow it in these exact steps.
@@ -13,6 +14,7 @@ Here are the instructions for how to run this app locally. Please ensure to foll
 1) cd MLStreamlitApp
 2) pip install -r requirements.txt
 3) streamlit run app.py
+   
 
 **Libraries Needed:**
 
@@ -33,6 +35,7 @@ Hyperparameters for Decision Tree: Max Depth, Min Samples Split, and Criterion
 Performance Metrics: Accuracy, Precision, Recall
 
 
+
 **References:**
 
 Google for Developers, Classification: Accuracy, recall, precision, and related metrics (I used this for defining the concepts of accuracy, precision, and recall) https://developers.google.com/machine-learning/crash-course/classification/accuracy-precision-recall
@@ -40,6 +43,7 @@ Google for Developers, Classification: Accuracy, recall, precision, and related 
 UC Irvine Machine Learning Repository, Iris (I used this for additional information and inspiration for using the "Iris" dataset as my sample dataset for my app. https://archive.ics.uci.edu/dataset/53/iris
 
 Serrano, Chapter 7 (for defining the concepts of accuracy, precision, and recall)
+
 
 
 **Screenshot of App:**
