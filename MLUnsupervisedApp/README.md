@@ -33,7 +33,7 @@ The libraries you will need for this app are:
 
 Models: K-Means Clustering, Hierarchical Clustering, PCA
 
-Hyperparameters for Models: Number of clusters (k), number of components, and cluster size
+Hyperparameters for Models: Number of clusters (k), number of components, and linkage criterion
 
 Performance Metrics: Explained Variance Ratio and Silhouette Score 
 
